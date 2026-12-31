@@ -1,60 +1,55 @@
-# VVER-1200 Extended Station Blackout (SBO) — PCTRAN (Project ongoing)
+# VVER-1200 Extended Station Blackout Transient — PCTRAN
+
+**Project status:** Completed simulator run and supporting materials  
+**Simulator:** PCTRAN VVER-1200
 
 ## Project overview
 
-This repository directory contains the completed project materials for a PCTRAN-based extended station blackout (SBO) transient simulation of a VVER-1200 reactor model. The calculation starts from the normal-operation initial condition at 100% rated thermal power and continues to approximately 1,800 s through successive simulator runs.
+This repository preserves a PCTRAN-based extended station blackout (SBO) transient study using the VVER-1200 simulator model. The documented calculation begins from the normal-operation initial condition at 100% rated thermal power and follows the simulator response to approximately 1,800 s through successive runs.
 
-The files are organized to keep the manuscript, exported simulation data, original plot images, and PCTRAN support files separate.
+**Scope clarification:** The materials in this repository document an extended SBO transient. They do not demonstrate a parametric study of operator-recovery delay, and no operator-recovery cases are claimed here. The repository name should therefore not be interpreted as evidence that delayed operator recovery was simulated.
 
 ## Repository contents
 
 ```text
-VVER1200-Extended-SBO-PCTRAN/
-├── README.md
-├── manuscript/
-│   └── VVER1200_Extended_SBO_Transient_Revised_Manuscript.docx
-├── data/
-│   ├── SBO TH.xls
-│   └── 1.xls
-├── figures/
-│   ├── B1.BMP
-│   ├── B2.BMP
-│   ├── B3.BMP
-│   └── B4.BMP
-└── simulator_files/
-    ├── aa.dat
-    ├── sbo.dat
-    ├── SB.dat
-    ├── sbo PLOTS.mdb
-    ├── SB PLOT.mdb
-    └── SB DOSE.mdb
+README.md
+manuscript/
+  VVER1200_Extended_SBO_Transient_Manuscript.docx
+data/
+  SBO TH.xls
+  1.xls
+figures/
+  B1.BMP
+  B2.BMP
+  B3.BMP
+  B4.BMP
+simulator_files/
+  SB DOSE.mdb
+  SB PLOT.mdb
+  sbo PLOTS.mdb
+  SB.dat
+  aa.dat
+  sbo.dat
 ```
 
-## File descriptions
+## Data and supporting files
 
-### Manuscript
-- `manuscript/VVER1200_Extended_SBO_Transient_Revised_Manuscript.docx` — project report/manuscript supplied with this archive. Its wording has been retained without editing.
-
-### Exported data
-- `data/SBO TH.xls` — extended SBO transient export; 366 recorded time points and 96 output columns, covering 0–1,802.5 s.
-- `data/1.xls` — additional PCTRAN Excel export; 61 recorded time points and 96 output columns.
+- `data/SBO TH.xls` — extended SBO transient export, reported as 366 time points and 96 output columns over 0–1,802.5 s.
+- `data/1.xls` — additional PCTRAN Excel export, reported as 61 time points and 96 output columns.
+- `figures/B1.BMP`–`B4.BMP` — original PCTRAN plot images supplied with the project materials.
+- `manuscript/VVER1200_Extended_SBO_Transient_Manuscript.docx` — accompanying manuscript/report file.
+- `simulator_files/` — original PCTRAN data and Microsoft Access support files. These files are retained under their supplied names and have not been modified.
 
 The exported variables include reactor power and neutron flux, primary-system pressure and temperatures, pressurizer and steam-generator levels, flow variables, and safety-system indicators.
 
-### Figures
-- `figures/B1.BMP` to `figures/B4.BMP` — original PCTRAN baseline plot images supplied with the project archive.
+## Interpretation
 
-### PCTRAN support files
-- `simulator_files/*.mdb` — Microsoft Access database files supplied with the project archive.
-- `simulator_files/*.dat` — small PCTRAN data/configuration files supplied with the project archive.
+The results are outputs from the PCTRAN VVER-1200 simulator model, not measurements from an operating nuclear power plant. They should be interpreted within the simulator's modelling assumptions and limitations. This repository does not establish plant-level safety margins or validate PCTRAN against a higher-fidelity system code or plant data.
 
-These files are preserved under their original filenames. Their internal contents have not been modified.
+## Reproducibility
 
-## Scope and interpretation
+The exported workbooks, original plot images, manuscript and simulator support files are provided for inspection. The repository preserves the supplied simulation record; it does not currently provide a complete automated workflow for rerunning the PCTRAN model from a clean installation.
 
-The results are outputs from the PCTRAN VVER-1200 simulator model, not measurements from an operating nuclear power plant. The repository preserves the completed reference SBO calculation and its supporting project files. It does not claim that unperformed operator-recovery cases were simulated.
+## Research boundary
 
-## Reproducibility and file integrity
-
-The original exported workbooks and simulator support files are included so that the reported values and project setup can be inspected. The manuscript and raw project files are kept separate from the original figure images.
-
+This repository should be distinguished from any separate LOCA/SBO study or future operator-recovery-delay cases. Such cases should only be described as completed after their corresponding simulator inputs, output data and analysis are added.
