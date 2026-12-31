@@ -1,4 +1,4 @@
-# VVER-1200 Extended Station Blackout (SBO) — PCTRAN
+# VVER-1200 Extended Station Blackout (SBO) — PCTRAN (Project ongoing)
 
 ## Project overview
 
